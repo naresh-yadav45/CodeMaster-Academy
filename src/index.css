@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html, body, #root { background: #fff; }
+body { color: #0B1B33; font-family: Figtree, system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+*:focus-visible { outline: 2px solid #1D4ED8; outline-offset: 2px; border-radius: 6px; }
+
+@layer components {
+  .card { @apply rounded-lg border border-line bg-white; }
+  .btn { @apply inline-flex min-h-[40px] items-center justify-center gap-2 rounded-md px-4 py-2 text-sm font-semibold transition-colors; }
+  .btn-primary { @apply btn bg-brand text-white hover:bg-brand-dark; }
+  .btn-ghost { @apply btn border border-line bg-white text-ink hover:bg-soft; }
+  .chip { @apply inline-flex items-center gap-1 rounded-md border border-line bg-white px-2.5 py-1 text-xs font-semibold text-muted hover:bg-soft; }
+  .chip-on { @apply border-brand bg-brand-tint text-brand; }
+  .h2 { @apply text-2xl font-extrabold tracking-tight sm:text-3xl; }
+  .input { @apply w-full rounded-md border border-line bg-white px-3 py-2.5 text-sm text-ink placeholder:text-slate-400; }
+  .prose-c p { @apply mb-3 leading-relaxed text-muted; }
+  .prose-c code, code.inline { @apply rounded border border-line bg-soft px-1.5 py-0.5 font-mono text-[0.85em] text-brand-dark; }
+  .table-wrap { @apply overflow-x-auto rounded-lg border border-line; }
+  .table-wrap table { @apply w-full min-w-[560px] text-left text-sm; }
+  .table-wrap th { @apply bg-soft px-4 py-2.5 font-bold; }
+  .table-wrap td { @apply border-t border-line px-4 py-2.5 align-top text-muted; }
+}
+.code { background: #0F1B2D; color: #E6EDF7; font-family: 'JetBrains Mono', ui-monospace, monospace; }
+.code-light { background: #F6F8FB; color: #0B1B33; font-family: 'JetBrains Mono', ui-monospace, monospace; }
+.tk-kw { color: #7AA2FF; } .tk-str { color: #9BE3A5; } .tk-num { color: #F2B880; } .tk-cm { color: #7E8CA3; font-style: italic; }
+.light .tk-kw { color: #1D4ED8; } .light .tk-str { color: #0F7B4F; } .light .tk-num { color: #B45309; } .light .tk-cm { color: #6B7A90; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+@media print { header, footer, nav, .no-print { display: none !important; } }
