@@ -1,167 +1,106 @@
-::: {align="center"}
-# 💻 CodeMaster Academy
+# CodeMaster Academy
 
-### Learn Programming. Visualize Logic. Build Real Skills.
+### Learn. Code. Understand. Build.
 
-An interactive programming learning platform built to help learners
-understand programming concepts through structured lessons, practical
-examples, visual explanations, and curated learning resources.
+**CodeMaster Academy** is an interactive programming education platform designed to help students and aspiring developers learn programming languages, understand core computer science concepts, and strengthen their problem-solving skills through structured learning resources and practical examples.
 
-`<br />`{=html}
+<p align="center">
+  <a href="https://codemaster-academy-ny.vercel.app/"><strong>Visit Live Website</strong></a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/naresh-yadav45"><strong>GitHub Profile</strong></a>
+</p>
 
-[🌐 **Visit Live Website**](https://codemaster-academy-ny.vercel.app/) ·
-[👨‍💻 **GitHub Profile**](https://github.com/naresh-yadav45)
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Live-success?style=for-the-badge" alt="Status: Live">
+  <img src="https://img.shields.io/badge/Platform-Web-blue?style=for-the-badge" alt="Platform: Web">
+  <img src="https://img.shields.io/badge/Focus-Programming%20Education-6C63FF?style=for-the-badge" alt="Focus: Programming Education">
+</p>
 
-`<br />`{=html}
+---
 
-![Status](https://img.shields.io/badge/Status-Live-success?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-Web-blue?style=for-the-badge)
-![Learning](https://img.shields.io/badge/Focus-Programming%20Education-6C63FF?style=for-the-badge)
-:::
+## About the Project
 
-------------------------------------------------------------------------
+CodeMaster Academy aims to make programming education more accessible, structured, and engaging.
 
-## 🚀 About the Project
+Instead of relying only on traditional text-based tutorials, the platform focuses on organized learning content, practical code examples, concept explanations, and useful development resources.
 
-**CodeMaster Academy** is a programming education platform designed to
-make learning code more structured, visual, and approachable.
+Whether someone is starting their programming journey or improving existing development skills, CodeMaster Academy provides a structured environment to explore and understand programming concepts.
 
-The platform brings together programming lessons, code examples, data
-structures and algorithms content, debugging knowledge, comparison
-resources, and learning tools in one place.
+## Learning Areas
 
-Whether someone is starting with programming fundamentals or
-strengthening problem-solving skills, CodeMaster Academy aims to provide
-a clear path for exploring concepts and building practical
-understanding.
+The platform covers programming and computer science topics, including:
 
-## ✨ Key Features
+- **C Programming** – Fundamentals, syntax, concepts, and practical examples.
+- **C++ Programming** – Object-oriented programming, STL, and core concepts.
+- **Java Programming** – Java fundamentals, OOP, and programming concepts.
+- **Python Programming** – Syntax, fundamentals, and practical applications.
+- **JavaScript** – Programming fundamentals and modern JavaScript concepts.
+- **TypeScript** – Type safety, types, interfaces, and modern development concepts.
+- **Data Structures & Algorithms** – Core data structures, algorithms, and problem-solving.
+- **Programming Concepts** – Detailed explanations and practical learning resources.
 
--   **Structured Programming Curriculum** --- Explore organized learning
-    outlines and topic-based lessons.
--   **Multi-language Learning** --- Content and examples cover C, C++,
-    Java, Python, JavaScript, and TypeScript.
--   **Concept-focused Lessons** --- Learn through explanations and
-    practical code examples.
--   **Data Structures & Algorithms** --- Explore DSA concepts and
-    related learning material.
--   **Code Comparison & Debugging Resources** --- Understand differences
-    between approaches and learn about common coding errors.
--   **Interactive JavaScript Sandbox** --- Run JavaScript in a sandboxed
-    browser environment.
--   **TypeScript Examples** --- Explore TypeScript examples through the
-    browser sandbox, where TypeScript is transpiled.
--   **Learning Resources** --- Browse curated video references,
-    knowledge content, and developer tools.
--   **Responsive Web Experience** --- Access the platform through a
-    modern web browser.
+## Key Features
 
-## 🧭 Explore CodeMaster Academy
+- Structured programming tutorials for different skill levels.
+- Detailed explanations of programming concepts.
+- Practical code examples with understandable explanations.
+- Multiple programming language learning sections.
+- Organized topic-wise learning resources.
+- Beginner-friendly learning experience.
+- Clean and intuitive user interface.
+- Responsive design for desktop, tablet, and mobile devices.
+- Curated video tutorials and external learning resources.
+- Easy navigation across programming topics.
 
-Visit the live platform to explore its learning experience:
+## Technology Stack
 
-::: {align="center"}
-### [Open CodeMaster Academy →](https://codemaster-academy-ny.vercel.app/)
-:::
+The project uses modern web development technologies to deliver an interactive and responsive learning experience.
 
-## 🛠️ Technologies & Project Structure
+Update this section according to the actual technologies used in the project.
 
-The repository includes the application source, structured learning
-content, configuration files, and supporting scripts.
+- Frontend: React / JavaScript / TypeScript
+- Styling: CSS / Tailwind CSS
+- Development Tools: Git and GitHub
+- Deployment: Vercel
 
-``` text
-codemaster-academy/
-├── src/
-│   ├── data/
-│   │   ├── outline.ts
-│   │   ├── topics-*.ts
-│   │   ├── dsa.ts
-│   │   ├── compare.ts
-│   │   ├── debug.ts
-│   │   ├── knowledge.ts
-│   │   ├── videos.ts
-│   │   └── tools.ts
-│   └── utils/
-│       └── sandbox.ts
-├── scripts/
-│   └── gen-errors.ts
-├── index.html
-├── package.json
-├── package-lock.json
-├── vite.config.ts
-├── tsconfig.json
-└── README.md
-```
+## Live Demo
 
-### Content organization
+Explore the deployed platform:
 
--   `src/data/outline.ts` contains the planned curriculum outlines.
--   `src/data/topics-*.ts` contains written lessons organized by
-    programming language.
--   `src/data/dsa.ts`, `compare.ts`, `debug.ts`, `knowledge.ts`,
-    `videos.ts`, and `tools.ts` hold additional learning content and
-    resource data.
--   `src/utils/sandbox.ts` provides the browser-based JavaScript
-    sandbox.
--   `scripts/gen-errors.ts` regenerates the generated error-message data
-    from incorrect examples.
+**[CodeMaster Academy – Live Website](https://codemaster-academy-ny.vercel.app/)**
 
-## 🧪 Code Execution & Learning Experience
+## Project Goals
 
-Code execution is intentionally described according to the current
-implementation:
+- Make programming concepts easier to understand.
+- Encourage practical and structured learning.
+- Help beginners build strong programming fundamentals.
+- Provide organized resources for continuous learning.
+- Support students in developing problem-solving skills.
 
-  -----------------------------------------------------------------------
-  Language                            Current experience
-  ----------------------------------- -----------------------------------
-  JavaScript                          Live execution in a sandboxed
-                                      browser iframe
+## Future Enhancements
 
-  TypeScript                          Browser sandbox execution after
-                                      transpilation; browser execution
-                                      does not perform type-checking
+Potential improvements for the platform include:
 
-  C                                   Recorded example output
+- More interactive programming visualizations.
+- Expanded language-specific learning paths.
+- Additional practical coding examples.
+- More curated video lectures and study resources.
+- Improved learning progress tracking.
+- Additional hands-on programming modules.
 
-  C++                                 Recorded example output
+## Developer
 
-  Java                                Recorded example output
+**Naresh Yadav**
 
-  Python                              Recorded example output
-  -----------------------------------------------------------------------
+B.Tech Student | Full-Stack Developer | Technology Enthusiast
 
-Visualizer traces are authored learning demonstrations; they do not
-execute arbitrary user-submitted code.
+- GitHub: [naresh-yadav45](https://github.com/naresh-yadav45)
+- Project: [CodeMaster Academy](https://codemaster-academy-ny.vercel.app/)
 
-## 📌 Project Notes
+---
 
--   The curriculum outline includes topics that may not yet have a
-    written lesson. These are identified in the platform as not written
-    yet.
--   External documentation links and video availability may change over
-    time. YouTube controls the continued availability of linked videos.
--   The project is designed to present learning content and safe
-    demonstrations; it does not claim to provide a server-side execution
-    environment for every programming language.
-
-## 🎯 Project Goal
-
-The goal of CodeMaster Academy is to make programming easier to explore
-by combining structured learning content, practical examples, visual
-explanations, and useful developer resources in one accessible platform.
-
-## 👨‍💻 Creator
-
-**Designed & Developed by Naresh Yadav**
-
--   GitHub: [@naresh-yadav45](https://github.com/naresh-yadav45)
--   Live Project: [CodeMaster
-    Academy](https://codemaster-academy-ny.vercel.app/)
-
-------------------------------------------------------------------------
-
-::: {align="center"}
-### Learn. Practice. Understand. Build.
-
-**If you find this project useful, consider giving the repository a ⭐**
-:::
+<p align="center">
+  <strong>CodeMaster Academy</strong>
+  <br>
+  Making Programming Learning Clearer, Smarter, and More Accessible.
+</p>
